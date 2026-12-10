@@ -29,6 +29,11 @@
 - 提供限制在工作区内、带大小上限的 `read_file` 工具。
 - 使用 SLF4J + Logback 输出运行日志，使用 kotlinx.serialization 处理 JSON。
 
+## 环境要求
+
+- JDK 21：`build.gradle.kts` 用 `jvmToolchain(21)` 指定，本机没有时 Gradle 会提示安装或按工具链配置下载。
+- Gradle 不需要单独安装，仓库自带 Gradle Wrapper（9.3.0），统一用 `./gradlew`。
+
 ## 运行真实流程
 
 模型、超时、Turn Step 上限、Session 和工作区配置位于 `config.yaml`。文件只保存环境变量名，不保存 API Key。
